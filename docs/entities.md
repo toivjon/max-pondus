@@ -63,6 +63,8 @@ Their allowed values and relationships are defined in [shared/exercises.json](..
 
 The catalog serves as the single source of truth for these definitions.
 
+The catalog's JSON Schema is defined in [shared/exercises.schema.json](../shared/exercises.schema.json).
+
 Display names and descriptions are localized by the frontend.
 
 Each Subset references a concrete Exercise identifier. Left-side, right-side and both-side variations are distinct Exercises where applicable.

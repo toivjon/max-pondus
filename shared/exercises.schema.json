@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Max Pondus Exercise Catalog",
+  "type": "object",
+  "required": [
+    "muscleGroups",
+    "exercises"
+  ],
+  "properties": {
+    "muscleGroups": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/code"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "$ref": "#/$defs/code"
+        }
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/exercise"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)*$"
+    },
+    "exercise": {
+      "type": "object",
+      "required": [
+        "variants",
+        "muscles",
+        "weightMultiplier"
+      ],
+      "properties": {
+        "variants": {
+          "$ref": "#/$defs/variants"
+        },
+        "muscles": {
+          "$ref": "#/$defs/muscles"
+        },
+        "weightMultiplier": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "variants": {
+      "type": "object",
+      "oneOf": [
+        {
+          "required": [
+            "BOTH"
+          ],
+          "properties": {
+            "BOTH": {
+              "$ref": "#/$defs/code"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "minProperties": 1,
+          "properties": {
+            "LEFT": {
+              "$ref": "#/$defs/code"
+            },
+            "RIGHT": {
+              "$ref": "#/$defs/code"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "muscles": {
+      "type": "object",
+      "required": [
+        "primary",
+        "secondary"
+      ],
+      "properties": {
+        "primary": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/code"
+          }
+        },
+        "secondary": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/code"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
