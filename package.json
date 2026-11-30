@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate:exercises": "node ./scripts/validate-exercises.ts"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0"
+  }
+}
