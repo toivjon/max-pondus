@@ -65,42 +65,6 @@ This section contains an abstract list of the service features.
 - Program workouts can be individually customized (e.g. light and intense weeks etc.).
 - User may see their own program progress and history.
 
-## Entities
+## Domain Model
 
-This section contains information about the application entities and their relationships.
-
-```mermaid
-erDiagram
-  Role         ||--o{ User     : ""
-  User         ||--o{ Program  : ""
-  User         ||--o{ Workout  : ""
-  Program      |o--o{ Workout  : ""
-  Workout      ||--o{ Set      : ""
-  Set          ||--o{ Subset   : ""
-  Muscle-Group ||--o{ Muscle   : ""
-  Muscle       }o--o{ Exercise : "" 
-  Mechanics    ||--o{ Exercise : ""
-  Exercise     ||--o{ Link     : ""
-  Exercise     ||--o{ Subset   : ""
-  User         ||--o{ Workout  : ""
-```
-
-| Entity       | Description                                                                            |
-| ------------ | -------------------------------------------------------------------------------------- |
-| Exercise     | An activity which requires physical effort.                                            |
-| Link         | A link to a external source providing additional info (e.g. videos & additional info). |
-| Mechanics    | A category how an exercise handles motion and force.                                   |
-| Muscle       | A part of the body that handles the physical effort.                                   |
-| Muscle Group | A logical group of muscles in a body.                                                  |
-| Program      | A set of scheduled physical activities for a time period.                              |
-| Role         | A group of application use permissions.                                                |
-| Set          | A logical group of exercise repetition sets.                                           |
-| Subset       | A set of repetitions of an exercise.                                                   |
-| User         | An identifiable user of the application.                                               |
-| Workout      | A single session of physical activity.                                                 |
-
-## Schema
-
-This section contains information about the application database schema.
-
-TODO
+The domain model, entity relationships and business rules are documented in [docs/entities.md](docs/entities.md).
