@@ -1,1 +1,30 @@
-{}
+{
+  "muscleGroups": {
+    "CHEST": [
+      "PECTORALIS_MAJOR"
+    ],
+    "ARMS": [
+      "TRICEPS_BRACHII"
+    ],
+    "SHOULDERS": [
+      "DELTOID_ANTERIOR"
+    ]
+  },
+  "exercises": [
+    {
+      "variants": {
+        "BOTH": "DUMBBELL_BENCH_PRESS"
+      },
+      "muscles": {
+        "primary": [
+          "PECTORALIS_MAJOR"
+        ],
+        "secondary": [
+          "TRICEPS_BRACHII",
+          "DELTOID_ANTERIOR"
+        ]
+      },
+      "weightMultiplier": 2
+    }
+  ]
+}
