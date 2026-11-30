@@ -6,7 +6,7 @@ Worry no more, MaX Pondus is here!
 
 ## Structure
 
-This monorepo is split into following parts.
+This monorepo is organized into the following parts:
 
 - backend
 - frontend
@@ -14,7 +14,7 @@ This monorepo is split into following parts.
 - scripts
 - documentation
 
-Both projects and their usage instructions can be found under the corresponding folders.
+Backend and frontend instructions are available in their respective directories.
 
 ## Features
 
