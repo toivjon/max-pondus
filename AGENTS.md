@@ -9,3 +9,8 @@ Read this document before implementing or modifying domain-related functionality
 Preserve documented domain invariants.
 
 Do not modify domain rules without explicit approval.
+
+## Development Guidelines
+
+- Follow the development and validation instructions in `README.md`.
+- Run the relevant validation commands before completing changes.

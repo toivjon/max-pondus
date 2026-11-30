@@ -10,6 +10,18 @@ This monorepo is split into backend and frontend projects.
 
 Both projects and their usage instructions can be found under the corresponding folders.
 
+## Exercise Catalog
+
+The exercise catalog is defined in `shared/exercises.json` and its schema in `shared/exercises.schema.json`.
+
+Run the following command after modifying either file:
+
+```bash
+npm run validate:exercises
+```
+
+The validation is implemented in `scripts/validate-exercises.ts` and is also executed automatically in CI.
+
 ## Features
 
 This section contains an abstract list of the service features.
