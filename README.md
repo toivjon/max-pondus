@@ -31,6 +31,10 @@ MaX Pondus is a weight training journal for recording workouts and tracking stre
 
 The domain model, entity relationships and business rules are documented in [docs/entities.md](docs/entities.md).
 
+## Architecture
+
+The system architecture and data flows are documented in [docs/architecture.md](docs/architecture.md).
+
 ## Exercise Catalog
 
 The exercise catalog is defined in `shared/exercises.json` and its schema in `shared/exercises.schema.json`.
