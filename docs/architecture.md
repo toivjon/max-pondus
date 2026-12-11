@@ -45,6 +45,7 @@ Solid arrows represent runtime communication. Dashed arrows represent shared ref
 - The frontend is responsible for localized presentation, including display names and descriptions.
 - Exercises are identified by stable catalog codes, not localized names or descriptions.
 - The shared exercise catalog is application-managed reference data and is not editable by users.
+- State-changing application operations must be atomic.
 
 ## Exercise Catalog
 
@@ -65,10 +66,7 @@ Solid arrows represent runtime communication. Dashed arrows represent shared ref
 
 ## Open Decisions
 
-- HTTP API endpoints, payloads and error handling.
-- Authentication and authorization mechanisms.
-- Workout update granularity.
-- Database schema, migrations and transaction boundaries.
-- Conflict handling for concurrent workout edits.
-- Runtime distribution and loading of the exercise catalog.
-- MCP tool and resource definitions, transport, deployment and authorization model.
+- Authentication and authorization strategy.
+- Exercise catalog distribution strategy.
+- Concurrency control strategy.
+- MCP integration architecture.
