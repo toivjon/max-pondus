@@ -12,6 +12,14 @@ The backend is a modular monolith exposing REST and MCP interfaces.
 
 Application functionality is organized into cohesive modules within a single deployable backend application.
 
+## Quality Attributes
+
+- Prefer simplicity and maintainability over premature scalability.
+- Keep domain and application logic independently testable.
+- Prioritize data integrity and security.
+- Minimize infrastructure and operational complexity.
+- Avoid mandatory paid service dependencies.
+
 ## Logical Architecture
 
 The system consists of the following logical components and dependencies.
